@@ -4,4 +4,9 @@ dist/
 .DS_Store
 *.log
 
+docs
 to-process
+.env.local
+
+README.md
+admin/
