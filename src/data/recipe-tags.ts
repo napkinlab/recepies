@@ -14,6 +14,7 @@ export const RECIPE_TAGS = [
   "турецкая-кухня",
   "французская-кухня",
   "русская-кухня",
+  "грузинская-кухня",
 ] as const;
 
 export type RecipeTag = (typeof RECIPE_TAGS)[number];

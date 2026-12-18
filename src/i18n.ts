@@ -104,6 +104,7 @@ export const tagNames: Record<Locale, Record<RecipeTag, string>> = {
     "турецкая-кухня": "турецкая кухня",
     "французская-кухня": "французская кухня",
     "русская-кухня": "русская кухня",
+    "грузинская-кухня": "грузинская кухня",
   },
   en: {
     десерт: "dessert",
@@ -121,6 +122,7 @@ export const tagNames: Record<Locale, Record<RecipeTag, string>> = {
     "турецкая-кухня": "Turkish cuisine",
     "французская-кухня": "French cuisine",
     "русская-кухня": "Russian cuisine",
+    "грузинская-кухня": "Georgian cuisine",
   },
 };
 
